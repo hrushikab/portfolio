@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="H / B favicon">
+  <defs>
+    <radialGradient id="bgGlow" cx="75%" cy="20%" r="82%">
+      <stop offset="0%" stop-color="#6d273f" stop-opacity="1"/>
+      <stop offset="46%" stop-color="#1a0e13" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#080708" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="bgPlum" cx="22%" cy="88%" r="58%">
+      <stop offset="0%" stop-color="#8e3e56" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#080708" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7dce5" stop-opacity="0.52"/>
+      <stop offset="48%" stop-color="#d98aa0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f0cad6" stop-opacity="0.36"/>
+    </linearGradient>
+    <linearGradient id="slashGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c26d86"/>
+      <stop offset="50%" stop-color="#e298ad"/>
+      <stop offset="100%" stop-color="#fae2ea"/>
+    </linearGradient>
+    <clipPath id="bSpineClip">
+      <rect x="38.3" y="19" width="20" height="26"/>
+    </clipPath>
+    <mask id="bMask">
+      <rect x="0" y="0" width="64" height="64" fill="#000"/>
+      <g clip-path="url(#bSpineClip)" fill="#fff">
+        <rect x="38.3" y="19" width="4.4" height="26"/>
+        <rect x="38.3" y="19" width="6.96" height="14.28"/>
+        <circle cx="45.26" cy="26.14" r="7.14"/>
+        <rect x="38.3" y="29.68" width="7.84" height="15.32"/>
+        <circle cx="46.14" cy="37.34" r="7.66"/>
+        <rect x="42.7" y="22.85" width="2.56" height="6.83" fill="#000"/>
+        <circle cx="45.26" cy="26.265" r="3.415" fill="#000"/>
+        <rect x="42.7" y="33.28" width="3.44" height="7.87" fill="#000"/>
+        <circle cx="46.14" cy="37.215" r="3.935" fill="#000"/>
+        <rect x="38.3" y="19" width="4.4" height="26" fill="#fff"/>
+      </g>
+    </mask>
+  </defs>
+
+  <!-- Obsidian squircle with velvet dusty-rose ambient glow -->
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16" fill="url(#bgGlow)"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16" fill="url(#bgPlum)"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16" fill="none" stroke="url(#rimGrad)" stroke-width="1.5"/>
+
+  <!-- H (pure vector paths) -->
+  <path d="M10.2 19H14.7V30H21.7V19H26.2V45H21.7V34H14.7V45H10.2Z" fill="#f7f3f4"/>
+
+  <!-- Signature dusty-rose slash / -->
+  <line x1="35.8" y1="14.5" x2="28.8" y2="49.5" stroke="url(#slashGrad)" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- B (laser-straight spine & geometric bowls) -->
+  <rect x="38.3" y="19" width="16" height="26" fill="#f7f3f4" mask="url(#bMask)"/>
+</svg>
